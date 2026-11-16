@@ -136,7 +136,7 @@ Responsive weather application with live weather information and forecast featur
 - Dark mode.
 - Responsive UI.
 
-[View Repository](https://github.com/lokeshkumar72/weather-dashboard)
+[View Repository](https://github.com/lokeshkumar72/weather-dashboard) · [Live Demo](https://weather-dashboard-tawny-two.vercel.app/)
 
 ### 🌐 3D Portfolio
 
@@ -144,7 +144,8 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 **Technologies:** Web Development · 3D Web Design
 
-[View Repository](https://github.com/lokeshkumar72/3D_Portfolio)
+[View Repository](https://github.com/lokeshkumar72/3D_Portfolio) · [Live Demo](https://3-d-portfolio-ten-mu-39.vercel.app/)
+
 
 ---
 
