@@ -1,3 +1,4 @@
+
 <!-- ================= HERO ================= -->
 
 <div align="center">
@@ -37,7 +38,7 @@ const lokesh = {
   databases: ["MongoDB", "MySQL"],
   tools: ["Git", "GitHub", "Postman", "VS Code"],
   currentlyFocusedOn: "Building scalable web applications",
-  goal: "Creating useful and user-friendly digital products",
+  goal: "Creating useful and user-friendly digital products"
 };
 ```
 
@@ -172,9 +173,9 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 <div align="center">
 
 <img
-  src="https://ghchart.rshah.org/0077ff/lokeshkumar72"
-  alt="Lokesh Kumar Singh's GitHub Contribution Graph"
-  width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&area_color=0077FF&hide_border=true&custom_title=Lokesh%20Kumar%20Singh%27s%20Contribution%20Graph"
+width="100%"
+alt="Lokesh Kumar Singh GitHub Contribution Activity Graph"
 />
 
 </div>
