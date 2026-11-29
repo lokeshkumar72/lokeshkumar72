@@ -1,4 +1,3 @@
-
 <!-- ================= HERO ================= -->
 
 <div align="center">
@@ -38,7 +37,7 @@ const lokesh = {
   databases: ["MongoDB", "MySQL"],
   tools: ["Git", "GitHub", "Postman", "VS Code"],
   currentlyFocusedOn: "Building scalable web applications",
-  goal: "Creating useful and user-friendly digital products"
+  goal: "Creating useful and user-friendly digital products",
 };
 ```
 
@@ -146,7 +145,6 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 [View Repository](https://github.com/lokeshkumar72/3D_Portfolio) · [Live Demo](https://3-d-portfolio-ten-mu-39.vercel.app/)
 
-
 ---
 
 <!-- ================= GITHUB ANALYTICS ================= -->
@@ -173,7 +171,11 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img
+  src="https://ghchart.rshah.org/0077ff/lokeshkumar72"
+  alt="Lokesh Kumar Singh's GitHub Contribution Graph"
+  width="100%"
+/>
 
 </div>
 
