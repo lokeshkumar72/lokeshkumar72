@@ -160,16 +160,6 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
     alt="GitHub Statistics"
   />
 </a>
-
-<!-- Top Languages -->
-<a href="https://github.com/lokeshkumar72">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
-    width="100%"
-    alt="Most Used Programming Languages"
-  />
-</a>
-
 <!-- GitHub Streak -->
 <a href="https://github.com/lokeshkumar72">
   <img
@@ -178,7 +168,14 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
     alt="GitHub Contribution Streak"
   />
 </a>
-
+<!-- Top Languages -->
+<a href="https://github.com/lokeshkumar72">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
+    width="100%"
+    alt="Most Used Programming Languages"
+  />
+</a>
 </div>
 
 ---
