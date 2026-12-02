@@ -153,7 +153,6 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 <div align="center">
 
 <!-- GitHub Stats -->
-
 <a href="https://github.com/lokeshkumar72">
   <img
     src="https://github-stats-extended.vercel.app/api?username=lokeshkumar72&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF"
@@ -162,10 +161,7 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
   />
 </a>
 
-<br/><br/>
-
 <!-- Top Languages -->
-
 <a href="https://github.com/lokeshkumar72">
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
@@ -174,10 +170,7 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
   />
 </a>
 
-<br/><br/>
-
 <!-- GitHub Streak -->
-
 <a href="https://github.com/lokeshkumar72">
   <img
     src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA"
