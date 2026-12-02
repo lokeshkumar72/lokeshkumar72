@@ -153,11 +153,16 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <div align="center">
 
+
 <!-- GitHub Stats -->
-<img height="180em" width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
+<img height="180em" width="49%"
+src="https://github-stats-extended.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true"
+alt="GitHub Stats" />
 
 <!-- Top Languages -->
-<img height="180em" width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8" alt="Top Languages" />
+<img height="180em" width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
+alt="Top Languages" />
 
 <br/><br/>
 
