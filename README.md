@@ -153,13 +153,14 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <div align="center">
 
-
 <!-- GitHub Stats -->
+
 <img height="180em" width="49%"
 src="https://github-stats-extended.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true"
 alt="GitHub Stats" />
 
 <!-- Top Languages -->
+
 <img height="180em" width="49%"
 src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
 alt="Top Languages" />
@@ -172,7 +173,12 @@ alt="Top Languages" />
 <br/><br/>
 
 <!-- Contribution Activity Graph -->
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&area_color=0077FF&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Graph" />
+
+<img
+  width="95%"
+  src="https://github-act-graph.rodriaum.com/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&area_color=0077FF&hide_border=true&custom_title=GitHub%20Contribution%20Activity"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
 
