@@ -153,17 +153,21 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github" />
+<!-- GitHub Stats -->
+<img height="180em" width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF" />
+<!-- Top Languages -->
+<img height="180em" width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" />
+<!-- GitHub Streak -->
+<img width="75%" src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
+
+<br/><br/>
+
+<!-- Contribution Activity Graph -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&area_color=0077FF&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Graph" />
 
 </div>
 
