@@ -154,17 +154,31 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <!-- GitHub Stats -->
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api?username=lokeshkumar72&show_icons=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+<img
+  src="https://github-readme-stats.vercel.app/api?username=lokeshkumar72&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF"
+  width="49%"
+  height="180"
+  alt="Lokesh Kumar Singh GitHub Statistics"
+/>
 
 <!-- Top Languages -->
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8" alt="Most Used Languages" />
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
+  width="49%"
+  height="180"
+  alt="Most Used Programming Languages"
+/>
 
 <br/><br/>
 
 <!-- GitHub Streak -->
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Contribution Streak" />
+<img
+  src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA"
+  width="75%"
+  alt="GitHub Contribution Streak"
+/>
 
 </div>
 
@@ -176,7 +190,11 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&area_color=0077FF&hide_border=true&custom_title=Lokesh%20Kumar%20Singh%27s%20Contribution%20Graph" alt="GitHub Contribution Activity Graph" />
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&hide_border=true"
+  width="100%"
+  alt="Lokesh Kumar Singh GitHub Contribution Activity"
+/>
 
 </div>
 
