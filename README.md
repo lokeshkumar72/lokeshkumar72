@@ -161,11 +161,13 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <img width="75%" src="https://streak-stats.demolab.com?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF" />
 
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshkumar72&bg_color=000000&color=00A3FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" />
+
 </div>
 
 ---
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
