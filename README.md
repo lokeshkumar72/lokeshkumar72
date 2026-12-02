@@ -154,25 +154,37 @@ Interactive portfolio website exploring modern 3D web experiences and creative i
 
 <!-- GitHub Stats -->
 
-<div align="center">
+<a href="https://github.com/lokeshkumar72">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=lokeshkumar72&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF"
+    width="100%"
+    alt="GitHub Statistics"
+  />
+</a>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=lokeshkumar72&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00A3FF&icon_color=00A3FF&text_color=FFFFFF)](https://github.com/lokeshkumar72)
+<br/><br/>
 
-<br/>
+<!-- Top Languages -->
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8)](https://github.com/lokeshkumar72)
+<a href="https://github.com/lokeshkumar72">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshkumar72&layout=compact&hide_border=true&bg_color=000000&title_color=00A3FF&text_color=FFFFFF&langs_count=8"
+    width="100%"
+    alt="Most Used Programming Languages"
+  />
+</a>
 
-</div>
-
-<br/>
+<br/><br/>
 
 <!-- GitHub Streak -->
 
-<img
-  src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA"
-  width="75%"
-  alt="GitHub Contribution Streak"
-/>
+<a href="https://github.com/lokeshkumar72">
+  <img
+    src="https://streak-stats.demolab.com/?user=lokeshkumar72&theme=black-ice&hide_border=true&background=000000&ring=0077FF&fire=00A3FF&currStreakLabel=00A3FF&sideLabels=FFFFFF&dates=AAAAAA"
+    width="100%"
+    alt="GitHub Contribution Streak"
+  />
+</a>
 
 </div>
 
