@@ -80,74 +80,130 @@ const lokesh = {
 
 ## `03` / FEATURED PROJECTS
 
+<p align="center">
+  <b>A selection of my development projects</b><br/>
+  <sub>Building practical applications with modern web technologies.</sub>
+</p>
+
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/lokeshkumar72/Netflix-clone">
-<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/movieflix.png" width="100%" alt="MovieFlix Screenshot" />
-</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/Netflix-clone">
+    <img src="./screenshots/movieflix.png" width="100%" alt="MovieFlix Project Preview"/>
+  </a>
+</p>
 
-<h3>🎬 MovieFlix</h3>
+<h3 align="center">MovieFlix</h3>
 
-<p>Netflix-inspired movie browsing application with Firebase authentication and TMDB API integration.</p>
+<p align="center">
+  <sub>Netflix-inspired movie discovery and browsing experience.</sub>
+</p>
 
-<p><strong>Tech Stack</strong><br/>React.js · Vite · Firebase · TMDB API</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/TMDB-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white" alt="TMDB"/>
+</p>
 
-<a href="https://github.com/lokeshkumar72/Netflix-clone">Repository ↗</a> ·
-<a href="https://movieflix-eight-olive.vercel.app/">Live Demo ↗</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/Netflix-clone"><b>VIEW REPOSITORY</b></a>
+  &nbsp; | &nbsp;
+  <a href="https://movieflix-eight-olive.vercel.app/"><b>LIVE DEMO</b></a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/lokeshkumar72/task-management-app">
-<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/task-management.png" width="100%" alt="Task Management Screenshot" />
-</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/task-management-app">
+    <img src="./screenshots/task-management.png" width="100%" alt="Task Management Project Preview"/>
+  </a>
+</p>
 
-<h3>⚡ Task Management App</h3>
+<h3 align="center">Task Management App</h3>
 
-<p>Full-stack task management platform with authentication, task operations and real-time communication.</p>
+<p align="center">
+  <sub>Full-stack task management with authentication and real-time communication.</sub>
+</p>
 
-<p><strong>Tech Stack</strong><br/>React.js · Node.js · Express.js · MongoDB · JWT · Socket.io</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io"/>
+</p>
 
-<a href="https://github.com/lokeshkumar72/task-management-app">Repository ↗</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/task-management-app"><b>VIEW REPOSITORY</b></a>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/lokeshkumar72/weather-dashboard">
-<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/weather-dashboard.png" width="100%" alt="Weather Dashboard Screenshot" />
-</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/weather-dashboard">
+    <img src="./screenshots/weather-dashboard.png" width="100%" alt="Weather Dashboard Project Preview"/>
+  </a>
+</p>
 
-<h3>🌦️ Weather Dashboard</h3>
+<h3 align="center">Weather Dashboard</h3>
 
-<p>Responsive weather application with live weather information and forecast features.</p>
+<p align="center">
+  <sub>Responsive weather application with live conditions and forecasts.</sub>
+</p>
 
-<p><strong>Tech Stack</strong><br/>React.js · Vite · OpenWeather API · Tailwind CSS</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/OpenWeather-EB6E4B?style=flat-square&logo=openweathermap&logoColor=white" alt="OpenWeather"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
-<a href="https://github.com/lokeshkumar72/weather-dashboard">Repository ↗</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/weather-dashboard"><b>VIEW REPOSITORY</b></a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/lokeshkumar72/3D_Portfolio">
-<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/3d-portfolio.png" width="100%" alt="3D Portfolio Screenshot" />
-</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/3D_Portfolio">
+    <img src="./screenshots/3d-portfolio.png" width="100%" alt="3D Portfolio Project Preview"/>
+  </a>
+</p>
 
-<h3>🌐 3D Portfolio</h3>
+<h3 align="center">3D Portfolio</h3>
 
-<p>Interactive 3D developer portfolio showcasing a modern web development experience.</p>
+<p align="center">
+  <sub>Interactive 3D developer portfolio with an immersive web experience.</sub>
+</p>
 
-<p><strong>Tech Stack</strong><br/>React.js · Three.js · JavaScript</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
 
-<a href="https://github.com/lokeshkumar72/3D_Portfolio">Repository ↗</a> ·
-<a href="https://3-d-portfolio-ten-mu-39.vercel.app/">Live Demo ↗</a>
+<p align="center">
+  <a href="https://github.com/lokeshkumar72/3D_Portfolio"><b>VIEW REPOSITORY</b></a>
+  &nbsp; | &nbsp;
+  <a href="https://3-d-portfolio-ten-mu-39.vercel.app/"><b>LIVE DEMO</b></a>
+</p>
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <sub>More projects and code available on my GitHub profile.</sub>
+</p>
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 ## `04` / GITHUB ANALYTICS
