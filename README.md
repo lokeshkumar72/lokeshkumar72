@@ -80,70 +80,101 @@ const lokesh = {
 
 ## `03` / FEATURED PROJECTS
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
 <div align="center">
 
 <a href="https://github.com/lokeshkumar72/Netflix-clone">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshkumar72&repo=Netflix-clone&theme=github_dark&hide_border=true&bg_color=000000" alt="MovieFlix Repository" />
+<img src="./screenshots/movieflix.png" width="100%" alt="MovieFlix Screenshot" />
 </a>
-<a href="https://github.com/lokeshkumar72/task-management-app">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshkumar72&repo=task-management-app&theme=github_dark&hide_border=true&bg_color=000000" alt="Task Management Repository" />
-</a>
-<a href="https://github.com/lokeshkumar72/weather-dashboard">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshkumar72&repo=weather-dashboard&theme=github_dark&hide_border=true&bg_color=000000" alt="Weather Dashboard Repository" />
-</a>
-<a href="https://github.com/lokeshkumar72/3D_Portfolio">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshkumar72&repo=3D_Portfolio&theme=github_dark&hide_border=true&bg_color=000000" alt="3D Portfolio Repository" />
-</a>
-
-</div>
 
 ### 🎬 MovieFlix
 
 Netflix-inspired movie browsing application with Firebase authentication and TMDB API integration.
 
-**Technologies:** React.js · Vite · Firebase · TMDB API
+**Technologies**
 
-- User authentication.
-- Dynamic movie browsing.
-- API-based movie information.
-- Responsive interface.
+React.js · Vite · Firebase · TMDB API
 
-[Repository](https://github.com/lokeshkumar72/Netflix-clone) · [Live Demo](https://movieflix-eight-olive.vercel.app/)
+[Repository ↗](https://github.com/lokeshkumar72/Netflix-clone)
+
+[Live Demo ↗](https://movieflix-eight-olive.vercel.app/)
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<a href="https://github.com/lokeshkumar72/task-management-app">
+<img src="./screenshots/task-management.png" width="100%" alt="Task Management Screenshot" />
+</a>
 
 ### ⚡ Task Management App
 
 Full-stack task management platform with authentication, task operations and real-time communication.
 
-**Technologies:** React.js · Node.js · Express.js · MongoDB · JWT · Socket.io
+**Technologies**
 
-- User authentication and authorization.
-- Task creation and management.
-- REST API integration.
-- Real-time communication.
+React.js · Node.js · Express.js · MongoDB · JWT · Socket.io
 
-[View Repository](https://github.com/lokeshkumar72/task-management-app)
+[Repository ↗](https://github.com/lokeshkumar72/task-management-app)
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<a href="https://github.com/lokeshkumar72/weather-dashboard">
+<img src="./screenshots/weather-dashboard.png" width="100%" alt="Weather Dashboard Screenshot" />
+</a>
 
 ### 🌦️ Weather Dashboard
 
 Responsive weather application with live weather information and forecast features.
 
-**Technologies:** React.js · Vite · OpenWeather API · Tailwind CSS
+**Technologies**
 
-- Weather information and forecasts.
-- Celsius and Fahrenheit conversion.
-- Dark mode.
-- Responsive UI.
+React.js · Vite · OpenWeather API · Tailwind CSS
 
-[View Repository](https://github.com/lokeshkumar72/weather-dashboard)
+[Repository ↗](https://github.com/lokeshkumar72/weather-dashboard)
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<a href="https://github.com/lokeshkumar72/3D_Portfolio">
+<img src="./screenshots/3d-portfolio.png" width="100%" alt="3D Portfolio Screenshot" />
+</a>
 
 ### 🌐 3D Portfolio
 
-Interactive portfolio website exploring modern 3D web experiences and creative interface design.
+Interactive 3D developer portfolio showcasing a modern web development experience.
 
-**Technologies:** React.js · JavaScript · 3D Web Design
+**Technologies**
 
-[View Repository](https://github.com/lokeshkumar72/3D_Portfolio) · [Live Demo](https://3-d-portfolio-ten-mu-39.vercel.app/)
+React.js · Three.js · JavaScript
 
+[Repository ↗](https://github.com/lokeshkumar72/3D_Portfolio)
+
+[Live Demo ↗](https://3-d-portfolio-ten-mu-39.vercel.app/)
+
+</div>
+
+</td>
+</tr>
+</table>
 ---
 
 <!-- ================= GITHUB ANALYTICS ================= -->
