@@ -84,99 +84,70 @@ const lokesh = {
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
-
 <a href="https://github.com/lokeshkumar72/Netflix-clone">
-<img src="./screenshots/movieflix.png" width="100%" alt="MovieFlix Screenshot" />
+<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/movieflix.png" width="100%" alt="MovieFlix Screenshot" />
 </a>
 
-### 🎬 MovieFlix
+<h3>🎬 MovieFlix</h3>
 
-Netflix-inspired movie browsing application with Firebase authentication and TMDB API integration.
+<p>Netflix-inspired movie browsing application with Firebase authentication and TMDB API integration.</p>
 
-**Technologies**
+<p><strong>Tech Stack</strong><br/>React.js · Vite · Firebase · TMDB API</p>
 
-React.js · Vite · Firebase · TMDB API
-
-[Repository ↗](https://github.com/lokeshkumar72/Netflix-clone)
-
-[Live Demo ↗](https://movieflix-eight-olive.vercel.app/)
-
-</div>
+<a href="https://github.com/lokeshkumar72/Netflix-clone">Repository ↗</a> ·
+<a href="https://movieflix-eight-olive.vercel.app/">Live Demo ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
-
 <a href="https://github.com/lokeshkumar72/task-management-app">
-<img src="./screenshots/task-management.png" width="100%" alt="Task Management Screenshot" />
+<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/task-management.png" width="100%" alt="Task Management Screenshot" />
 </a>
 
-### ⚡ Task Management App
+<h3>⚡ Task Management App</h3>
 
-Full-stack task management platform with authentication, task operations and real-time communication.
+<p>Full-stack task management platform with authentication, task operations and real-time communication.</p>
 
-**Technologies**
+<p><strong>Tech Stack</strong><br/>React.js · Node.js · Express.js · MongoDB · JWT · Socket.io</p>
 
-React.js · Node.js · Express.js · MongoDB · JWT · Socket.io
-
-[Repository ↗](https://github.com/lokeshkumar72/task-management-app)
-
-</div>
+<a href="https://github.com/lokeshkumar72/task-management-app">Repository ↗</a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
-
 <a href="https://github.com/lokeshkumar72/weather-dashboard">
-<img src="./screenshots/weather-dashboard.png" width="100%" alt="Weather Dashboard Screenshot" />
+<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/weather-dashboard.png" width="100%" alt="Weather Dashboard Screenshot" />
 </a>
 
-### 🌦️ Weather Dashboard
+<h3>🌦️ Weather Dashboard</h3>
 
-Responsive weather application with live weather information and forecast features.
+<p>Responsive weather application with live weather information and forecast features.</p>
 
-**Technologies**
+<p><strong>Tech Stack</strong><br/>React.js · Vite · OpenWeather API · Tailwind CSS</p>
 
-React.js · Vite · OpenWeather API · Tailwind CSS
-
-[Repository ↗](https://github.com/lokeshkumar72/weather-dashboard)
-
-</div>
+<a href="https://github.com/lokeshkumar72/weather-dashboard">Repository ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
-
 <a href="https://github.com/lokeshkumar72/3D_Portfolio">
-<img src="./screenshots/3d-portfolio.png" width="100%" alt="3D Portfolio Screenshot" />
+<img src="https://raw.githubusercontent.com/lokeshkumar72/lokeshkumar72/main/screenshots/3d-portfolio.png" width="100%" alt="3D Portfolio Screenshot" />
 </a>
 
-### 🌐 3D Portfolio
+<h3>🌐 3D Portfolio</h3>
 
-Interactive 3D developer portfolio showcasing a modern web development experience.
+<p>Interactive 3D developer portfolio showcasing a modern web development experience.</p>
 
-**Technologies**
+<p><strong>Tech Stack</strong><br/>React.js · Three.js · JavaScript</p>
 
-React.js · Three.js · JavaScript
-
-[Repository ↗](https://github.com/lokeshkumar72/3D_Portfolio)
-
-[Live Demo ↗](https://3-d-portfolio-ten-mu-39.vercel.app/)
-
-</div>
+<a href="https://github.com/lokeshkumar72/3D_Portfolio">Repository ↗</a> ·
+<a href="https://3-d-portfolio-ten-mu-39.vercel.app/">Live Demo ↗</a>
 
 </td>
 </tr>
 </table>
----
-
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 ## `04` / GITHUB ANALYTICS
